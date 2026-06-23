@@ -1,0 +1,3 @@
+Users(id, name, email, password, role)
+Posts(id, title, content, authorId, createdAt)
+Comments(id, postId, userId, comment, createdAt)

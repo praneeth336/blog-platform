@@ -1,0 +1,13 @@
+Blog Platform with Comments
+Prepared By: Ratna Jyo Pranith Kurma
+
+Features:
+1. User Registration and Login
+2. Authentication and Authorization
+3. Create, Edit, Delete Posts
+4. Comment System
+5. RESTful APIs
+6. Database Integration
+
+Expected Outcome:
+Gain hands-on experience in full-stack development and content management systems.
